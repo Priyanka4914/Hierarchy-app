@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Hierarchy-app/static/css/main.a9f8cef0.css",
+    "main.js": "/Hierarchy-app/static/js/main.f7d1f4ad.js",
+    "static/js/453.f003c2d6.chunk.js": "/Hierarchy-app/static/js/453.f003c2d6.chunk.js",
+    "index.html": "/Hierarchy-app/index.html",
+    "main.a9f8cef0.css.map": "/Hierarchy-app/static/css/main.a9f8cef0.css.map",
+    "main.f7d1f4ad.js.map": "/Hierarchy-app/static/js/main.f7d1f4ad.js.map",
+    "453.f003c2d6.chunk.js.map": "/Hierarchy-app/static/js/453.f003c2d6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a9f8cef0.css",
+    "static/js/main.f7d1f4ad.js"
+  ]
+}
